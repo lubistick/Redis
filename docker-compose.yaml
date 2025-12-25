@@ -1,0 +1,9 @@
+services:
+  redis:
+    image: redis:8.4-alpine
+    container_name: redis-demo
+    volumes:
+      - redis_data:/data
+
+volumes:
+  redis_data:
